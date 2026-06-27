@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadam Diagnostic & Pathology Laboratory - Pandharpur</title>
+    <!-- Tailwind CSS for high-fidelity responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#0a4ba6',
+                        brandBlueDark: '#003884',
+                        brandGreen: '#0fba1a',
+                        brandGreenDark: '#0c9c14',
+                        brandGray: '#475569',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .bg-glass {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image: radial-gradient(#0a4ba6 0.5px, transparent 0.5px), radial-gradient(#0fba1a 0.5px, #ffffff 0.5px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- 1. HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-glass border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo (Referencing 1000355086.webp) -->
+                <div class="flex items-center space-x-3">
+                    <img src="1000355086.webp" alt="Kadam Diagnostics Logo" class="h-16 w-auto object-contain">
+                    <div class="hidden md:block">
+                        <span class="block text-xl font-bold text-brandBlue tracking-tight leading-none">Kadam Diagnostics</span>
+                        <span class="text-xs font-semibold text-brandGreen tracking-wider uppercase">Pathology Laboratory</span>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <nav class="hidden lg:flex space-x-8 font-medium">
+                    <a href="#home" class="text-brandBlue hover:text-brandGreen transition">Home</a>
+                    <a href="#about" class="text-slate-600 hover:text-brandBlue transition">About Us</a>
+                    <a href="#tests" class="text-slate-600 hover:text-brandBlue transition">Tests</a>
+                    <a href="#packages" class="text-slate-600 hover:text-brandBlue transition">Packages</a>
+                    <a href="#book-test" class="text-slate-600 hover:text-brandBlue transition">Book Test</a>
+                    <a href="#contact" class="text-slate-600 hover:text-brandBlue transition">Contact</a>
+                </nav>
+
+                <!-- Quick Action Buttons -->
+                <div class="hidden sm:flex items-center space-x-4">
+                    <a href="tel:8087870121" class="flex items-center space-x-2 text-brandBlue font-bold hover:text-brandBlueDark transition">
+                        <i class="fa-solid fa-phone-volume text-lg animate-pulse"></i>
+                        <span>8087870121</span>
+                    </a>
+                    <a href="#book-test" class="bg-brandBlue text-white px-5 py-2.5 rounded-full font-semibold shadow-md shadow-blue-200 hover:bg-brandBlueDark hover:shadow-lg transition duration-200">
+                        Book Appointment
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-700 hover:text-brandBlue focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-4 pb-6 space-y-3">
+            <a href="#home" class="block text-brandBlue font-semibold py-2">Home</a>
+            <a href="#about" class="block text-slate-600 font-semibold py-2">About Us</a>
+            <a href="#tests" class="block text-slate-600 font-semibold py-2">Tests</a>
+            <a href="#packages" class="block text-slate-600 font-semibold py-2">Packages</a>
+            <a href="#book-test" class="block text-slate-600 font-semibold py-2">Book Test</a>
+            <a href="#contact" class="block text-slate-600 font-semibold py-2">Contact</a>
+            <div class="pt-4 border-t border-slate-100 flex flex-col space-y-3">
+                <a href="tel:8087870121" class="flex items-center justify-center space-x-2 bg-slate-100 py-3 rounded-xl text-brandBlue font-bold">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call: 8087870121</span>
+                </a>
+                <a href="https://wa.me/918087870121?text=Hi,%20I%20want%20to%20book%20a%20test." target="_blank" class="flex items-center justify-center space-x-2 bg-green-500 hover:bg-green-600 text-white py-3 rounded-xl font-bold">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO BANNER -->
+    <section id="home" class="relative bg-gradient-to-br from-slate-900 to-brandBlue text-white overflow-hidden py-16 lg:py-24">
+        <!-- Abstract Bio-grid background decoration -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Hero Left (Text & Buttons) -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 bg-white/10 px-4 py-1.5 rounded-full border border-white/20 text-brandGreen font-semibold text-sm">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span class="text-white">Pandharpur's Most Trusted Pathology Lab</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                    Precision in Every Test. <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brandGreen to-teal-300">Trusted Healthcare.</span>
+                </h1>
+                <p class="text-slate-300 text-lg max-w-2xl mx-auto lg:mx-0">
+                    Kadam Diagnostic & Pathology Laboratory pradan karta hai behtareen diagnostics aur NABL standard ke testing protocols. Hamare certified technologists aur modern machines ensure karte hain ki aapko mile bilkul accurate report.
+                </p>
+
+                <!-- Key Hero CTA Buttons -->
+                <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#book-test" class="bg-brandGreen hover:bg-brandGreenDark text-white font-bold px-8 py-4 rounded-full shadow-lg shadow-green-900/30 transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-calendar-check mr-2"></i> Book Home Sample Collection
+                    </a>
+                    <a href="tel:8087870121" class="bg-white/10 hover:bg-white/25 border border-white/30 text-white font-bold px-8 py-4 rounded-full transition flex items-center">
+                        <i class="fa-solid fa-phone mr-2"></i> Call Now
+                    </a>
+                </div>
+
+                <!-- Trust badges -->
+                <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 text-center lg:text-left">
+                    <div>
+                        <span class="block text-3xl font-bold text-brandGreen">100%</span>
+                        <span class="text-xs text-slate-400">Accurate Reports</span>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-bold text-brandGreen">Free</span>
+                        <span class="text-xs text-slate-400">Home Collection</span>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-bold text-brandGreen">Fast</span>
+                        <span class="text-xs text-slate-400">WhatsApp Reports</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Right (Interactive Banner Widget & Logo Spotlight) -->
+            <div class="lg:col-span-5 flex flex-col justify-center items-center">
+                <div class="relative bg-white text-slate-800 p-8 rounded-3xl shadow-2xl max-w-md w-full border border-slate-100">
+                    <!-- Little Badge -->
+                    <div class="absolute -top-4 right-6 bg-red-500 text-white text-xs uppercase tracking-widest font-bold px-3 py-1 rounded-full">
+                        Fast Booking
+                    </div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="1000355086.webp" alt="Kadam Diagnostics Logo" class="h-12 w-auto">
+                        <div>
+                            <h3 class="font-bold text-lg text-brandBlue">Kadam Diagnostics</h3>
+                            <p class="text-xs text-slate-500 font-semibold">Tulsi Vrindavan Branch, Pandharpur</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-6">
+                        Kyon wait karna? Abhi apna sample collection book karein. Hamare certified experts sahi samay par aapke ghar aakar blood collection karenge.
+                    </p>
+                    <div class="space-y-3">
+                        <a href="#book-test" class="block text-center bg-brandBlue hover:bg-brandBlueDark text-white font-bold py-3.5 rounded-xl transition">
+                            Book Test Online
+                        </a>
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="tel:8087870121" class="flex items-center justify-center space-x-2 border border-slate-200 hover:bg-slate-50 text-brandBlue font-bold py-3 rounded-xl transition">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>Call Now</span>
+                            </a>
+                            <a href="https://wa.me/918087870121?text=Hi%20Kadam%20Diagnostics,%20I%20want%20to%20book%20a%20test%20package." target="_blank" class="flex items-center justify-center space-x-2 bg-green-500 hover:bg-green-600 text-white font-bold py-3 rounded-xl transition">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT US -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- About Image with Logo Colors Accent -->
+                <div class="lg:col-span-5 relative">
+                    <div class="absolute -top-4 -left-4 w-72 h-72 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+                    <div class="absolute -bottom-4 -right-4 w-72 h-72 bg-green-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse" style="animation-delay: 2s;"></div>
+                    <div class="relative bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-lg">
+                        <img src="1000355086.webp" alt="Kadam Lab Brand Emblem" class="w-2/3 mx-auto drop-shadow-xl">
+                        <div class="mt-8 bg-brandBlue text-white p-5 rounded-2xl text-center">
+                            <span class="text-3xl font-extrabold block">Pandharpur</span>
+                            <span class="text-sm tracking-wider text-slate-200">Our Primary Diagnostic Hub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Text content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-brandGreen font-bold tracking-wider uppercase">Vikas Aur Vishwas (About Our Lab)</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950">
+                        Kadam Diagnostic & Pathology Laboratory
+                    </h2>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Tulsi Vrindavan, Pandharpur me sthit hamari laboratory ek highly sophisticated and technology-driven healthcare facility hai. Hum reliable aur accurate diagnostic solutions pradan karte hain. Hamara aim hai ki har patient ko sahi reporting pradan ki jaye taaki medical treatments behtar tarike se ho sakein.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="p-2 bg-blue-50 rounded-lg text-brandBlue">
+                                <i class="fa-solid fa-microscope text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Certified Experts</h4>
+                                <p class="text-sm text-slate-500">Aapki har reporting expert pathologists ke under verify ki jati hai.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="p-2 bg-green-50 rounded-lg text-brandGreen">
+                                <i class="fa-solid fa-house-chimney text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Home Collection</h4>
+                                <p class="text-sm text-slate-500">Ghar se sample lena convenient aur hygiene safety guidelines ke sath.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WHY CHOOSE US (क्यों चुनें हमें) -->
+    <section class="py-20 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-brandGreen font-bold tracking-wider uppercase">Our Core Strengths</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950">क्यों चुनें हमें?</h2>
+                <p class="text-slate-600">Pandharpur ke sabse behtar pathology lab service ke piche hain hamare yeh bemisaal features:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-blue-50 text-brandBlue rounded-xl flex items-center justify-center text-2xl font-bold mb-6">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">NABL Standards Compliance</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Hamare standard testing protocols strict NABL guidelines ko follow karte hain taaki reports bilkul unbiased aur accurate rahein.
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-green-50 text-brandGreen rounded-xl flex items-center justify-center text-2xl font-bold mb-6">
+                        <i class="fa-solid fa-truck-pickup"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Free Safe Home Collection</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Aapke convenient time ke anusaar hum safely sample collect karte hain bina kisi extra charge ke hamare regular packages par.
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-red-50 text-red-500 rounded-xl flex items-center justify-center text-2xl font-bold mb-6">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Super Fast Turn-around Time</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Emergency tests aur routine profiles ki digital reports aapke WhatsApp par usi din deliver kar di jaati hain.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TESTS (CBC, Thyroid, Diabetes, Liver, Kidney, Vitamin & 100+ Tests list) -->
+    <section id="tests" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-brandBlue font-bold tracking-wider uppercase">Our Diagnoses</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950">हमारी सेवाएँ और Tests</h2>
+                <p class="text-slate-600">Blood aur body vital parameter analyses ke liye hum advance automated tests perform karte hain.</p>
+            </div>
+
+            <!-- Major Test Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                <!-- CBC -->
+                <div class="bg-slate-50 hover:bg-slate-100/70 p-6 rounded-2xl border border-slate-100 flex space-x-4 items-start transition duration-200">
+                    <div class="p-3 bg-red-100 text-red-600 rounded-xl text-xl"><i class="fa-solid fa-droplet"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-lg">CBC (Complete Blood Count)</h4>
+                        <p class="text-sm text-slate-500 mt-1">Anemia, infection aur platelet-count se judi report ke liye accurate estimation.</p>
+                    </div>
+                </div>
+                <!-- Thyroid -->
+                <div class="bg-slate-50 hover:bg-slate-100/70 p-6 rounded-2xl border border-slate-100 flex space-x-4 items-start transition duration-200">
+                    <div class="p-3 bg-blue-100 text-brandBlue rounded-xl text-xl"><i class="fa-solid fa-shield-virus"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-lg">Thyroid Profile (T3, T4, TSH)</h4>
+                        <p class="text-sm text-slate-500 mt-1">Thyroid hormones ke balance aur thyroid gland functioning check karne ke liye.</p>
+                    </div>
+                </div>
+                <!-- Diabetes -->
+                <div class="bg-slate-50 hover:bg-slate-100/70 p-6 rounded-2xl border border-slate-100 flex space-x-4 items-start transition duration-200">
+                    <div class="p-3 bg-yellow-100 text-yellow-600 rounded-xl text-xl"><i class="fa-solid fa-cubes"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-lg">Diabetes (Fasting, PP, HbA1c)</h4>
+                        <p class="text-sm text-slate-500 mt-1">Sugar levels ko check aur 3 mahine ke average glycated hemoglobin monitoring ke liye.</p>
+                    </div>
+                </div>
+                <!-- Liver Function -->
+                <div class="bg-slate-50 hover:bg-slate-100/70 p-6 rounded-2xl border border-slate-100 flex space-x-4 items-start transition duration-200">
+                    <div class="p-3 bg-orange-100 text-orange-600 rounded-xl text-xl"><i class="fa-solid fa-hospital-user"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-lg">Liver Function Test (LFT)</h4>
+                        <p class="text-sm text-slate-500 mt-1">Bilirubin, SGOT, SGPT enzymes level aur overall liver healthy status report.</p>
+                    </div>
+                </div>
+                <!-- Kidney Function -->
+                <div class="bg-slate-50 hover:bg-slate-100/70 p-6 rounded-2xl border border-slate-100 flex space-x-4 items-start transition duration-200">
+                    <div class="p-3 bg-teal-100 text-teal-600 rounded-xl text-xl"><i class="fa-solid fa-vial"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-lg">Kidney Function Test (KFT)</h4>
+                        <p class="text-sm text-slate-500 mt-1">Creatinine, Urea, Uric acid monitoring se kidney filteration status.</p>
+                    </div>
+                </div>
+                <!-- Vitamin Tests -->
+                <div class="bg-slate-50 hover:bg-slate-100/70 p-6 rounded-2xl border border-slate-100 flex space-x-4 items-start transition duration-200">
+                    <div class="p-3 bg-purple-100 text-purple-600 rounded-xl text-xl"><i class="fa-solid fa-capsules"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-lg">Vitamin Profile (B12 & D3)</h4>
+                        <p class="text-sm text-slate-500 mt-1">Haddiyo aur energy levels ko behtar banane ke liye basic vit-studies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEARCH SYSTEM FOR 100+ TESTS -->
+            <div class="bg-slate-900 text-white rounded-3xl p-8 lg:p-12 shadow-xl relative overflow-hidden">
+                <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-brandGreen/20 rounded-full blur-2xl"></div>
+                
+                <div class="relative max-w-3xl mx-auto space-y-6 text-center">
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white">100+ Tests की पूरी सूची</h3>
+                    <p class="text-slate-300 text-sm sm:text-base">
+                        Kya aapko koi special test karwana hai? Humare database se search karein aur turant book karein.
+                    </p>
+                    
+                    <!-- Interactive Search Bar -->
+                    <div class="relative max-w-xl mx-auto">
+                        <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-slate-400">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </span>
+                        <input id="test-search-input" type="text" placeholder="Search like: HbA1c, CBC, Dengue, Lipid..." class="w-full pl-11 pr-4 py-4 rounded-2xl text-slate-800 bg-white shadow-md focus:outline-none focus:ring-2 focus:ring-brandGreen transition">
+                    </div>
+
+                    <!-- Test Search Results Container -->
+                    <div id="search-results-box" class="hidden max-h-60 overflow-y-auto bg-white text-slate-800 rounded-2xl shadow-xl mt-3 p-4 text-left divide-y divide-slate-100">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. HEALTH PACKAGES -->
+    <section id="packages" class="py-20 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-brandGreen font-bold tracking-wider uppercase">Preventive Diagnostics</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950">Special Health Packages</h2>
+                <p class="text-slate-600">Prevention is better than cure! Apne aur apne pariwar ke liye customized packages select karein.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Package 1: Basic Health Checkup -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/60 shadow-sm relative flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-blue-50 text-brandBlue text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase">Popular Routine</span>
+                        <h3 class="text-2xl font-bold text-slate-950 mb-2">Basic Health Checkup</h3>
+                        <p class="text-slate-500 text-sm mb-6">Sabhi age-groups ke liye general health evaluations.</p>
+                        <div class="space-y-3 border-t border-slate-100 pt-6">
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Complete Hemogram (CBC)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Urine Routine Analysis</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Blood Sugar Fasting</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Basic Kidney Screen (Urea)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t border-slate-100 mt-6 flex items-center justify-between">
+                        <button onclick="selectPackage('Basic Health Checkup')" class="bg-brandBlue hover:bg-brandBlueDark text-white font-bold py-2.5 px-6 rounded-xl transition text-sm">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 2: Diabetes Package -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/60 shadow-sm relative flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-yellow-50 text-yellow-600 text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase">Sugar Care</span>
+                        <h3 class="text-2xl font-bold text-slate-950 mb-2">Diabetes Package</h3>
+                        <p class="text-slate-500 text-sm mb-6">Sugar patients ke regular and average levels tracking ke liye.</p>
+                        <div class="space-y-3 border-t border-slate-100 pt-6">
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>HbA1c (Average Sugar)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Blood Sugar (Fasting & PP)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Urine Microalbumin</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t border-slate-100 mt-6 flex items-center justify-between">
+                        <button onclick="selectPackage('Diabetes Package')" class="bg-brandBlue hover:bg-brandBlueDark text-white font-bold py-2.5 px-6 rounded-xl transition text-sm">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 3: Executive Full Body Checkup -->
+                <div class="bg-white rounded-3xl p-8 border-2 border-brandGreen shadow-md relative flex flex-col justify-between">
+                    <div class="absolute -top-3.5 left-1/2 transform -translate-x-1/2 bg-brandGreen text-white text-xs font-bold px-4 py-1 rounded-full uppercase tracking-widest">
+                        Best Value
+                    </div>
+                    <div>
+                        <span class="inline-block bg-green-50 text-brandGreen text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase">Complete Care</span>
+                        <h3 class="text-2xl font-bold text-slate-950 mb-2">Executive Package</h3>
+                        <p class="text-slate-500 text-sm mb-6">Full body metabolic aur vital status analyses (60+ parameter tests).</p>
+                        <div class="space-y-3 border-t border-slate-100 pt-6">
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>CBC + ESR Profile</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Complete Liver Profile (LFT)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Complete Kidney Profile (KFT)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Lipid Profile (Cholesterol studies)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Thyroid Profile (TSH)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t border-slate-100 mt-6 flex items-center justify-between">
+                        <button onclick="selectPackage('Executive Package')" class="bg-brandGreen hover:bg-brandGreenDark text-white font-bold py-2.5 px-6 rounded-xl transition text-sm w-full text-center">
+                            Book Package
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 4: Senior Citizen Package -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/60 shadow-sm relative flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-purple-50 text-purple-600 text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase">Geriatric Care</span>
+                        <h3 class="text-2xl font-bold text-slate-950 mb-2">Senior Citizen Package</h3>
+                        <p class="text-slate-500 text-sm mb-6">Umar ke badhte padhaav ke liye vital body systems checking.</p>
+                        <div class="space-y-3 border-t border-slate-100 pt-6">
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Bone Health (Calcium, Vit D3)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Lipid (Heart Risk Parameters)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Rheumatoid Factor Arthritis check</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t border-slate-100 mt-6 flex items-center justify-between">
+                        <button onclick="selectPackage('Senior Citizen Package')" class="bg-brandBlue hover:bg-brandBlueDark text-white font-bold py-2.5 px-6 rounded-xl transition text-sm">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 5: Women's Health Package -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/60 shadow-sm relative flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-pink-50 text-pink-600 text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase">Women Wellness</span>
+                        <h3 class="text-2xl font-bold text-slate-950 mb-2">Women's Health Package</h3>
+                        <p class="text-slate-500 text-sm mb-6">Harmonal balance, bone, and complete blood profile evaluations for women.</p>
+                        <div class="space-y-3 border-t border-slate-100 pt-6">
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Complete Iron Studies (Anemia)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Thyroid Hormones Profile</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Calcium & Vitamin B12</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t border-slate-100 mt-6 flex items-center justify-between">
+                        <button onclick="selectPackage('Women\'s Health Package')" class="bg-brandBlue hover:bg-brandBlueDark text-white font-bold py-2.5 px-6 rounded-xl transition text-sm">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 6: Full Body Checkup -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200/60 shadow-sm relative flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-emerald-50 text-emerald-600 text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase">General Wellness</span>
+                        <h3 class="text-2xl font-bold text-slate-950 mb-2">Full Body Checkup</h3>
+                        <p class="text-slate-500 text-sm mb-6">Organ systems ki complete standard screening basic checkup.</p>
+                        <div class="space-y-3 border-t border-slate-100 pt-6">
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Liver Profile basic (LFT)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Kidney Profile basic (Urea, Creatinine)</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-slate-600 text-sm">
+                                <i class="fa-solid fa-circle-check text-brandGreen"></i>
+                                <span>Cholesterol total + CBC</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-8 border-t border-slate-100 mt-6 flex items-center justify-between">
+                        <button onclick="selectPackage('Full Body Checkup')" class="bg-brandBlue hover:bg-brandBlueDark text-white font-bold py-2.5 px-6 rounded-xl transition text-sm">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. BOOK TEST (Online Booking Form & Home Sample Collection) -->
+    <section id="book-test" class="py-20 bg-slate-900 text-white relative">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left descriptive part -->
+            <div class="lg:col-span-5 space-y-6 flex flex-col justify-center">
+                <span class="text-brandGreen font-bold tracking-wider uppercase">Easy Appointments</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Ghar Baithe Testing Karwayein</h2>
+                <p class="text-slate-300 text-base leading-relaxed">
+                    Hamari professional lab collection team aapke doorstep par sample collect karegi. Aap bas niche diye gaye form ko bharein aur hum aapse turant contact karenge.
+                </p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-brandGreen">
+                            <i class="fa-solid fa-truck-medical"></i>
+                        </div>
+                        <span class="text-slate-100 font-semibold text-sm">Certified Safe Home Sampling Kits</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-brandGreen">
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                        </div>
+                        <span class="text-slate-100 font-semibold text-sm">Transparency in Charges & Zero Hidden Costs</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-brandGreen">
+                            <i class="fa-solid fa-shield-virus"></i>
+                        </div>
+                        <span class="text-slate-100 font-semibold text-sm">Completely Sterile Sampling Procedures</span>
+                    </div>
+                </div>
+
+                <div class="pt-6 border-t border-white/10 space-y-3">
+                    <p class="text-slate-400 text-xs">Direct booking helpline:</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="tel:8087870121" class="bg-white text-slate-900 font-bold px-6 py-3 rounded-2xl flex items-center space-x-2 text-sm hover:bg-slate-100 transition">
+                            <i class="fa-solid fa-phone text-brandBlue"></i>
+                            <span>Call Now: 8087870121</span>
+                        </a>
+                        <a href="https://wa.me/918087870121?text=Hi%20Kadam%20Diagnostics,%20please%20schedule%20a%20home%20collection%20visit." target="_blank" class="bg-green-500 text-white font-bold px-6 py-3 rounded-2xl flex items-center space-x-2 text-sm hover:bg-green-600 transition">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>WhatsApp Booking</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right interactive booking form -->
+            <div class="lg:col-span-7">
+                <div class="bg-white text-slate-800 p-8 rounded-3xl shadow-2xl border border-slate-100">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-6">Online Booking Form</h3>
+                    
+                    <form id="booking-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2">Aapka Naam (Full Name) *</label>
+                                <input type="text" id="patient-name" required placeholder="E.g., Rahul Kadam" class="w-full px-4 py-3 bg-slate-50 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandBlue transition">
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2">Mobile Number *</label>
+                                <input type="tel" id="patient-phone" required placeholder="E.g., 9876543210" class="w-full px-4 py-3 bg-slate-50 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandBlue transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2">Test / Package Select Karein *</label>
+                                <select id="selected-service" required class="w-full px-4 py-3 bg-slate-50 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandBlue transition">
+                                    <option value="" disabled selected>Select option</option>
+                                    <option value="Basic Health Checkup">Basic Health Checkup</option>
+                                    <option value="Diabetes Package">Diabetes Package</option>
+                                    <option value="Executive Package">Executive Package (60+ parameters)</option>
+                                    <option value="Senior Citizen Package">Senior Citizen Package</option>
+                                    <option value="Women's Health Package">Women's Health Package</option>
+                                    <option value="Full Body Checkup">Full Body Checkup</option>
+                                    <option value="CBC Test">CBC (Blood Count)</option>
+                                    <option value="Thyroid Profile">Thyroid Profile (T3, T4, TSH)</option>
+                                    <option value="Kidney Function Test">Kidney Function Test (KFT)</option>
+                                    <option value="Liver Function Test">Liver Function Test (LFT)</option>
+                                    <option value="Other Diagnostics">Other (100+ Tests ke anya)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2">Service Type *</label>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <label class="flex items-center justify-center px-4 py-3 bg-slate-50 hover:bg-slate-100 rounded-xl border border-slate-200 cursor-pointer transition">
+                                        <input type="radio" name="service-type" value="Home Sample Collection" checked class="mr-2 text-brandBlue focus:ring-brandBlue">
+                                        <span class="text-sm font-semibold">Home Sampling</span>
+                                    </label>
+                                    <label class="flex items-center justify-center px-4 py-3 bg-slate-50 hover:bg-slate-100 rounded-xl border border-slate-200 cursor-pointer transition">
+                                        <input type="radio" name="service-type" value="Lab Visit" class="mr-2 text-brandBlue focus:ring-brandBlue">
+                                        <span class="text-sm font-semibold">Lab Visit</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider font-bold text-slate-500 mb-2">Home Address (Home Sample Collection ke liye)</label>
+                            <textarea id="patient-address" rows="3" placeholder="Ghar ka address / Area details..." class="w-full px-4 py-3 bg-slate-50 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brandBlue transition"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-brandGreen hover:bg-brandGreenDark text-white font-bold py-4 rounded-xl shadow-lg transition duration-200">
+                            Book Now (Seedhe WhatsApp Par Book Karein)
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CONTACT (Location, Maps, Contact Info & Contact Form) -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-brandBlue font-bold tracking-wider uppercase">Find Us</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950">Contact & Location</h2>
+                <p class="text-slate-600">Aap kisi bhi samay laboratory visit kar sakte hain. Address aur details niche de gayi hain:</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Contact info cards -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-blue-100 text-brandBlue rounded-full flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-1">Our Lab Address</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Tulsi Vrindavan, Padmavati Plaza, Railway Station Road, Pandharpur, Maharashtra
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-green-100 text-brandGreen rounded-full flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-1">Call Booking Helpline</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-1">Phone: 8087870121</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">WhatsApp Support: 8087870121</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-1">Timings (Operational Hours)</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed">Mon - Sat: 7:00 AM - 8:00 PM</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">Sunday: On-Call (7:00 AM - 1:00 PM)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Map Embed & Form container -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="bg-slate-100 rounded-3xl overflow-hidden h-80 shadow-md border border-slate-200">
+                        <!-- Standard high quality Map link representing Pandharpur, Maharashtra area centered location -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15228.324831633512!2d75.3121544!3d17.6744883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc42df0ff1df89f%3A0xe9f75ec326e38fb5!2sPandharpur%2C%20Maharashtra%20413304!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" class="w-full h-full border-0" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-4 text-center md:text-left">
+                <div class="flex items-center justify-center md:justify-start space-x-3">
+                    <img src="1000355086.webp" alt="Kadam Logo" class="h-12 w-auto bg-white rounded-full p-0.5">
+                    <span class="text-white text-lg font-bold">Kadam Diagnostics</span>
+                </div>
+                <p class="text-sm leading-relaxed">
+                    Accuracy aur trust hi hamara main sankalp hai. Tulsi Vrindavan, Pandharpur me behtareen patholgical services.
+                </p>
+            </div>
+            
+            <div class="space-y-4 text-center md:text-left">
+                <h4 class="text-white font-bold text-lg">Links</h4>
+                <div class="flex flex-col space-y-2 text-sm">
+                    <a href="#home" class="hover:text-white transition">Home</a>
+                    <a href="#about" class="hover:text-white transition">About Us</a>
+                    <a href="#tests" class="hover:text-white transition">Tests</a>
+                    <a href="#packages" class="hover:text-white transition">Packages</a>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-center md:text-left">
+                <h4 class="text-white font-bold text-lg">Pandharpur Branch</h4>
+                <p class="text-sm">
+                    📍 Tulsi Vrindavan, Padmavati Plaza, Railway Station Road, Pandharpur
+                </p>
+                <p class="text-sm font-bold text-slate-200">
+                    📞 Call Booking: 8087870121
+                </p>
+            </div>
+        </div>
+        <div class="border-t border-slate-900 mt-12 pt-6 text-center text-xs text-slate-500">
+            &copy; 2026 Kadam Diagnostic & Pathology Laboratory. All Rights Reserved. Designed for absolute medical precision.
+        </div>
+    </footer>
+
+    <!-- MOBILE FLOATING ACTION FOOTER BAR -->
+    <div class="fixed bottom-0 inset-x-0 bg-white border-t border-slate-200 grid grid-cols-3 h-16 z-40 lg:hidden shadow-lg">
+        <a href="tel:8087870121" class="flex flex-col items-center justify-center text-brandBlue hover:bg-slate-50 border-r border-slate-100">
+            <i class="fa-solid fa-phone text-lg mb-1"></i>
+            <span class="text-xxs font-bold uppercase tracking-wider text-[10px]">Call Us</span>
+        </a>
+        <a href="https://wa.me/918087870121?text=Hi%20Kadam%20Diagnostics,%20I%20want%20to%20schedule%20a%20test%20appointment." target="_blank" class="flex flex-col items-center justify-center text-green-600 hover:bg-slate-50 border-r border-slate-100">
+            <i class="fa-brands fa-whatsapp text-xl mb-1"></i>
+            <span class="text-xxs font-bold uppercase tracking-wider text-[10px]">WhatsApp</span>
+        </a>
+        <a href="#book-test" class="flex flex-col items-center justify-center text-brandGreen hover:bg-slate-50">
+            <i class="fa-solid fa-calendar-check text-lg mb-1"></i>
+            <span class="text-xxs font-bold uppercase tracking-wider text-[10px]">Book Test</span>
+        </a>
+    </div>
+
+    <!-- MAIN JAVASCRIPT FOR DYNAMIC UTILITIES -->
+    <script>
+        // 1. MOBILE MENU TOGGLE
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Auto close menu when link clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. DYNAMIC PACKAGE SELECTOR
+        function selectPackage(packageName) {
+            const serviceSelect = document.getElementById('selected-service');
+            serviceSelect.value = packageName;
+            // Scroll to form smoothly
+            document.getElementById('book-test').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 3. WHATSAPP BOOKING INTEGRATION
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('patient-name').value;
+            const phone = document.getElementById('patient-phone').value;
+            const service = document.getElementById('selected-service').value;
+            const address = document.getElementById('patient-address').value;
+            
+            // Collect selected radio option for service type
+            const serviceTypeRadios = document.getElementsByName('service-type');
+            let serviceType = "Home Sample Collection";
+            for (let i = 0; i < serviceTypeRadios.length; i++) {
+                if (serviceTypeRadios[i].checked) {
+                    serviceType = serviceTypeRadios[i].value;
+                    break;
+                }
+            }
+
+            // Generate customized message details
+            let message = `*Hello Kadam Diagnostics!*%0A`;
+            message += `Mujhe ek test book karna hai:%0A%0A`;
+            message += `*Name:* ${name}%0A`;
+            message += `*Phone:* ${phone}%0A`;
+            message += `*Test/Package:* ${service}%0A`;
+            message += `*Type:* ${serviceType}%0A`;
+            if (address && serviceType === "Home Sample Collection") {
+                message += `*Address:* ${address}%0A`;
+            }
+            message += `%0APlease check and confirm my booking request soon.`;
+
+            // Redirect to official WhatsApp Business link
+            const url = `https://wa.me/918087870121?text=${message}`;
+            window.open(url, '_blank');
+        }
+
+        // 4. SEARCH FUNCTIONALITY FOR 100+ TESTS LIST
+        const popularTestsDatabase = [
+            { name: "CBC (Complete Blood Count)", desc: "Routine blood component analysis" },
+            { name: "Thyroid Profile Total (T3, T4, TSH)", desc: "Thyroid hormonal balance study" },
+            { name: "HbA1c", desc: "Average blood glucose for the past 3 months" },
+            { name: "Lipid Profile (Cholesterol)", desc: "Triglycerides, HDL, LDL cholesterol parameters" },
+            { name: "Liver Function Test (LFT)", desc: "Bilirubin, SGOT, SGPT enzyme analysis" },
+            { name: "Kidney Function Test (KFT / RFT)", desc: "Urea, Creatinine, Uric acid filter check" },
+            { name: "Vitamin D3 Test", desc: "Bone calcium health evaluation" },
+            { name: "Vitamin B12", desc: "Nerve function and RBC health marker" },
+            { name: "Dengue NS1 Antigen Test", desc: "Early stage Dengue diagnosis" },
+            { name: "Malaria Parasite Detection", desc: "Smear examination for malaria" },
+            { name: "Typhoid Widal Screen", desc: "Serological test for enteric fever" },
+            { name: "Lipase & Amylase Tests", desc: "Pancreatic evaluation biomarkers" },
+            { name: "Iron Studies & Ferritin", desc: "Chronic fatigue & anemia diagnosis" },
+            { name: "Semen Analysis", desc: "Fertility assessment studies" },
+            { name: "Urine Routine & Microscopic", desc: "UTI and kidney basic assessment" }
+        ];
+
+        const searchInput = document.getElementById('test-search-input');
+        const resultsBox = document.getElementById('search-results-box');
+
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase().trim();
+            if (query.length < 2) {
+                resultsBox.classList.add('hidden');
+                resultsBox.innerHTML = '';
+                return;
+            }
+
+            const filtered = popularTestsDatabase.filter(test => 
+                test.name.toLowerCase().includes(query) || 
+                test.desc.toLowerCase().includes(query)
+            );
+
+            if (filtered.length > 0) {
+                resultsBox.classList.remove('hidden');
+                resultsBox.innerHTML = filtered.map(test => `
+                    <div class="py-3 px-1 flex justify-between items-center hover:bg-slate-50 transition cursor-pointer" onclick="selectSearchedTest('${test.name}')">
+                        <div>
+                            <span class="block font-bold text-slate-900">${test.name}</span>
+                            <span class="text-xs text-slate-500">${test.desc}</span>
+                        </div>
+                        <span class="text-xs bg-green-50 text-brandGreen font-bold px-2 py-1 rounded border border-green-200">Click to Select</span>
+                    </div>
+                `).join('');
+            } else {
+                resultsBox.classList.remove('hidden');
+                resultsBox.innerHTML = `
+                    <div class="py-3 text-center text-slate-500 text-sm">
+                        No specific matches found. But you can book under "Other Diagnostics" options!
+                    </div>
+                `;
+            }
+        });
+
+        function selectSearchedTest(testName) {
+            const selectDropdown = document.getElementById('selected-service');
+            
+            // Check if dropdown already has the option
+            let optionExists = false;
+            for (let i = 0; i < selectDropdown.options.length; i++) {
+                if (selectDropdown.options[i].value === testName) {
+                    optionExists = true;
+                    selectDropdown.selectedIndex = i;
+                    break;
+                }
+            }
+
+            // Create option if it doesn't exist
+            if (!optionExists) {
+                const newOption = new Option(testName, testName);
+                selectDropdown.add(newOption);
+                selectDropdown.value = testName;
+            }
+
+            // Reset Search Box
+            searchInput.value = '';
+            resultsBox.classList.add('hidden');
+
+            // Scroll to Form
+            document.getElementById('book-test').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
+```eof
+
+Aapki **Kadam Diagnostic & Pathology Laboratory** ki professional website ab tayyar hai! Aap is file ko bina kisi badlav ke direct host kar sakte hain. Agar aapko koi naye tests ke names ya visual items update karne hon, toh mujhe bejhijhak batayein!
