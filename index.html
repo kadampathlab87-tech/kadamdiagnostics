@@ -3,276 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kadam Diagnostic & Pathology Laboratory - Pandharpur</title>
-    <!-- Tailwind CSS for high-fidelity responsive styling -->
+    <title>Kadam Diagnostic & Pathology Laboratory</title>
+
     <script src="https://cdn.tailwindcss.com"></script>
+
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
                         brandBlue: '#0a4ba6',
-                        brandBlueDark: '#003884',
                         brandGreen: '#0fba1a',
-                        brandGreenDark: '#0c9c14',
-                        brandGray: '#475569',
-                    },
-                    fontFamily: {
-                        sans: ['Poppins', 'Inter', 'sans-serif'],
                     }
                 }
             }
         }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
-        html { scroll-behavior: smooth; }
-        .bg-glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
-    </style>
 </head>
+
 <body class="bg-slate-50 text-slate-800">
 
-    <!-- 1. HEADER & NAVIGATION -->
-    <header class="sticky top-0 z-50 bg-glass border-b border-slate-100 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <!-- Brand Logo -->
-                <div class="flex items-center space-x-3">
-                    <img src="1000355086.jpg" alt="Kadam Diagnostics Logo" class="h-16 w-auto object-contain">
-                    <div class="hidden md:block">
-                        <span class="block text-xl font-bold text-brandBlue tracking-tight leading-none">Kadam Diagnostics</span>
-                        <span class="text-xs font-semibold text-brandGreen tracking-wider uppercase">Pathology Laboratory</span>
-                    </div>
-                </div>
+<!-- HEADER -->
+<header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
 
-                <!-- Navigation Links -->
-                <nav class="hidden lg:flex space-x-8 font-medium">
-                    <a href="#home" class="text-brandBlue hover:text-brandGreen transition">Home</a>
-                    <a href="#about" class="text-slate-600 hover:text-brandBlue transition">About Team</a>
-                    <a href="#tests" class="text-slate-600 hover:text-brandBlue transition">100+ Tests Menu</a>
-                    <a href="#packages" class="text-slate-600 hover:text-brandBlue transition">Health Packages</a>
-                    <a href="#reviews" class="text-slate-600 hover:text-brandBlue transition">Reviews</a>
-                    <a href="#contact" class="text-slate-600 hover:text-brandBlue transition">Find Us</a>
-                </nav>
-
-                <!-- Quick Action Buttons -->
-                <div class="hidden sm:flex items-center space-x-4">
-                    <a href="tel:8087870121" class="flex items-center space-x-2 text-brandBlue font-bold hover:text-brandBlueDark transition">
-                        <i class="fa-solid fa-phone-volume text-lg animate-pulse"></i>
-                        <span>8087870121</span>
-                    </a>
-                    <a href="https://wa.me/918087870121?text=Hi,%20I%20want%20to%20book%20a%20test." target="_blank" class="bg-brandBlue text-white px-5 py-2.5 rounded-full font-semibold shadow-md shadow-blue-200 hover:bg-brandBlueDark transition">
-                        Book Appointment
-                    </a>
-                </div>
+        <div class="flex items-center space-x-3">
+            <img src="1000355086.jpg" class="h-14">
+            <div>
+                <h1 class="font-bold text-brandBlue">Kadam Diagnostics</h1>
+                <p class="text-xs text-gray-500">Pathology Laboratory</p>
             </div>
         </div>
-    </header>
 
-    <!-- 2. HERO BANNER & CORE LEADERSHIP -->
-    <section id="home" class="relative bg-gradient-to-br from-slate-900 to-brandBlue text-white overflow-hidden py-16 lg:py-24">
-        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]"></div>
-        
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                <div class="inline-flex items-center space-x-2 bg-white/10 px-4 py-1.5 rounded-full border border-white/20 text-brandGreen font-semibold text-sm">
-                    <i class="fa-solid fa-circle-check"></i>
-                    <span class="text-white">Pandharpur's Most Trusted Pathology Center</span>
-                </div>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
-                    Precision Laboratory Diagnostics <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brandGreen to-teal-300">Driven by Certified Pathologists.</span>
-                </h1>
-                <p class="text-slate-300 text-lg max-w-2xl mx-auto lg:mx-0">
-                    Kadam Diagnostic & Pathology Laboratory delivers international quality testing protocols. Under professional medical control, we ensure precision diagnostics for your healthcare roadmap.
-                </p>
-
-                <!-- Trust badges -->
-                <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 text-center lg:text-left">
-                    <div><span class="block text-3xl font-bold text-brandGreen">100%</span><span class="text-xs text-slate-400">NABL Standards Compliant</span></div>
-                    <div><span class="block text-3xl font-bold text-brandGreen">Free</span><span class="text-xs text-slate-400">Home Sample Collection</span></div>
-                    <div><span class="block text-3xl font-bold text-brandGreen">Fast</span><span class="text-xs text-slate-400">WhatsApp Reports Same Day</span></div>
-                </div>
-            </div>
-
-            <!-- Leadership Profiles Card -->
-            <div class="lg:col-span-5 w-full">
-                <div class="bg-white text-slate-800 p-8 rounded-3xl shadow-2xl border border-slate-100 space-y-6">
-                    <div class="border-b pb-4">
-                        <span class="text-xs font-bold uppercase tracking-wider text-brandGreen">Chief Medical Consultant</span>
-                        <h3 class="text-2xl font-bold text-brandBlue">Dr. Pratibha Kadam</h3>
-                        <p class="text-sm font-semibold text-slate-600 bg-slate-100 inline-block px-3 py-1 rounded-md mt-1">M.B.B.S, MD Pathologist</p>
-                        <p class="text-xs text-slate-500 mt-2">Overseeing accurate diagnostic evaluations and report verifications.</p>
-                    </div>
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-brandBlue">Laboratory Administration</span>
-                        <h4 class="text-xl font-bold text-slate-900">Mr. Ajay Kadam</h4>
-                        <p class="text-sm text-brandGreen font-medium">Laboratory Owner & Managing Director</p>
-                        <p class="text-xs text-slate-500 mt-1">Committed to premium infrastructure and patient-first services.</p>
-                    </div>
-                    <div class="pt-2">
-                        <a href="https://wa.me/918087870121" class="block text-center bg-brandBlue hover:bg-brandBlueDark text-white font-bold py-3.5 rounded-xl transition shadow-lg">
-                            <i class="fa-brands fa-whatsapp mr-2"></i> Book Online via WhatsApp
-                        </a>
-                    </div>
-                </div>
-            </div>
+        <div class="hidden md:flex space-x-3">
+            <a href="https://maps.google.com" target="_blank" class="bg-red-500 text-white px-4 py-2 rounded-full">📍 Location</a>
+            <a href="https://google.com/search?q=Kadam+Diagnostic+reviews" target="_blank" class="bg-yellow-500 text-white px-4 py-2 rounded-full">⭐ Reviews</a>
+            <a href="https://instagram.com" target="_blank" class="bg-pink-500 text-white px-4 py-2 rounded-full">📸 Instagram</a>
         </div>
-    </section>
 
-    <!-- 3. CLINICAL LEADERSHIP & BRAND STATEMENT -->
-    <section id="about" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-5 relative">
-                    <div class="relative bg-slate-50 p-6 rounded-3xl border border-slate-100 shadow-xl text-center">
-                        <img src="1000355086.jpg" alt="Kadam Lab Brand Emblem" class="w-1/2 mx-auto drop-shadow-xl">
-                        <div class="mt-8 bg-brandBlue text-white p-5 rounded-2xl">
-                            <span class="text-2xl font-extrabold block">Tulsi Vrindavan Branch</span>
-                            <span class="text-xs tracking-wider text-slate-200">Pandharpur Medical Hub</span>
-                        </div>
-                    </div>
-                </div>
+    </div>
+</header>
 
-                <div class="lg:col-span-7 space-y-6">
-                    <span class="text-brandGreen font-bold tracking-wider uppercase">Advanced Clinical Excellence</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950">About Our Premium Healthcare Facility</h2>
-                    <p class="text-lg text-slate-600 leading-relaxed">
-                        Kadam Diagnostic & Pathology Laboratory represents accuracy, speed, and absolute consistency. Under the expert medical scanning of Dr. Pratibha Kadam and organized operations of Mr. Ajay Kadam, our lab leverages premium analyzers to deliver standard reports.
-                    </p>
-                </div>
-            </div>
+<!-- HERO -->
+<section class="bg-gradient-to-r from-brandBlue to-black text-white text-center p-10">
+
+    <img src="1000355086.jpg" class="h-24 mx-auto mb-4">
+
+    <h1 class="text-3xl font-bold">Kadam Diagnostic & Pathology Laboratory</h1>
+    <p class="text-gray-200 mt-2">Accurate Reports | Fast Service | Home Collection</p>
+
+    <!-- DOCTOR + OWNER -->
+    <div class="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto mt-6">
+
+        <div class="bg-white text-black p-4 rounded-xl">
+            <h3 class="font-bold text-brandBlue">👨‍⚕️ Doctor</h3>
+            <p>Dr Pratibha Kadam</p>
+            <p class="text-sm text-gray-600">(MBBS, MD Pathologist)</p>
         </div>
-    </section>
 
-    <!-- 4. THE 100+ COMPREHENSIVE TESTS CATALOG -->
-    <section id="tests" class="py-20 bg-slate-50 border-y border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                <span class="text-brandGreen font-bold tracking-wider uppercase">Comprehensive Lab Menu</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950">Our 100+ Specialized & Routine Tests</h2>
-                <p class="text-slate-600">Every panel is executed using fully automated modern analyzers to omit clinical manual errors.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Box 1 -->
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-lg text-brandBlue mb-4 flex items-center"><i class="fa-solid fa-droplet text-red-500 mr-2"></i> Hematology</h3>
-                    <ul class="text-sm space-y-2.5 text-slate-600">
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> CBC (Complete Blood Count)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Blood Grouping & Rh Typing</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> ESR & Reticulocyte Count</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Peripheral Blood Smear</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Bleeding & Clotting Time</li>
-                    </ul>
-                </div>
-                <!-- Box 2 -->
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-lg text-brandBlue mb-4 flex items-center"><i class="fa-solid fa-flask text-blue-500 mr-2"></i> Biochemistry</h3>
-                    <ul class="text-sm space-y-2.5 text-slate-600">
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> HbA1c & Blood Glucose</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Liver Function Test (LFT)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Kidney Function Test (KFT)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Lipid Profile (Cholesterol)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Serum Uric Acid & Urea</li>
-                    </ul>
-                </div>
-                <!-- Box 3 -->
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-lg text-brandBlue mb-4 flex items-center"><i class="fa-solid fa-dna text-purple-500 mr-2"></i> Immunology</h3>
-                    <ul class="text-sm space-y-2.5 text-slate-600">
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Thyroid Profile (T3, T4, TSH)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Vitamin D (25-Hydroxy)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Vitamin B12 Analysis</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Dengue & Malaria Serology</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Widal Test for Typhoid</li>
-                    </ul>
-                </div>
-                <!-- Box 4 -->
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-lg text-brandBlue mb-4 flex items-center"><i class="fa-solid fa-microscope text-teal-500 mr-2"></i> Urine & Special</h3>
-                    <ul class="text-sm space-y-2.5 text-slate-600">
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Urine Routine & Microscopy</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Urine Protein / Creatinine</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> Rheumatoid Factor (RA)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> C-Reactive Protein (CRP)</li>
-                        <li><i class="fa-solid fa-circle text-[6px] text-brandGreen mr-2"></i> And 80+ Other Vital Profiles</li>
-                    </ul>
-                </div>
-            </div>
+        <div class="bg-white text-black p-4 rounded-xl">
+            <h3 class="font-bold text-brandBlue">👤 Lab Owner</h3>
+            <p>Mr Ajay Kadam</p>
         </div>
-    </section>
 
-    <!-- 5. ADVANCED INTEGRATED HEALTH PACKAGES -->
-    <section id="packages" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <h2 class="text-3xl font-extrabold text-slate-950">Affordable Preventive Health Packages</h2>
-                <p class="text-slate-600 mt-2">Comprehensive medical checking at heavily optimized pricing modules.</p>
+    </div>
+
+</section>
+
+<!-- ABOUT + MAP -->
+<section class="max-w-7xl mx-auto p-6 grid md:grid-cols-2 gap-6">
+
+    <div class="bg-white p-5 rounded-xl shadow">
+        <h2 class="text-xl font-bold text-brandBlue">About Laboratory</h2>
+        <p class="text-gray-600 mt-2">
+            A trusted diagnostic and pathology laboratory providing accurate reports and home sample collection services.
+        </p>
+    </div>
+
+    <div class="bg-white p-5 rounded-xl shadow">
+        <h2 class="text-xl font-bold text-brandBlue mb-2">Live Location</h2>
+        <iframe class="w-full h-64 rounded-lg"
+            src="https://www.google.com/maps?q=Pandharpur&output=embed">
+        </iframe>
+    </div>
+
+</section>
+
+<!-- TESTS -->
+<section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+
+        <h2 class="text-2xl font-bold text-center text-brandBlue">100+ Blood Tests Available</h2>
+
+        <div class="grid md:grid-cols-3 gap-6 mt-8 text-sm">
+
+            <div class="bg-slate-50 p-4 rounded-xl">
+                <h3 class="font-bold text-brandBlue">Basic Tests</h3>
+                <p>CBC, ESR, Blood Group, Hemoglobin, Platelet Count, RBC Count</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Package Card 1 -->
-                <div class="bg-white border border-slate-200 rounded-3xl p-8 hover:border-brandBlue transition relative flex flex-col justify-between shadow-sm">
-                    <div>
-                        <h4 class="text-xl font-bold text-brandBlue">Executive Health Profile</h4>
-                        <p class="text-xs text-slate-400 mt-1">Includes 65 Vital Parameters</p>
-                        <p class="text-slate-600 text-sm mt-4">Covers CBC, Liver Health, Kidney Health, Blood Sugar, and Full Cholesterol Profiles.</p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t"><a href="https://wa.me/918087870121" class="block text-center border-2 border-brandBlue text-brandBlue font-bold py-2.5 rounded-xl hover:bg-brandBlue hover:text-white transition">Book via WhatsApp</a></div>
-                </div>
-                <!-- Package Card 2 -->
-                <div class="bg-white border-2 border-brandGreen rounded-3xl p-8 shadow-md relative flex flex-col justify-between">
-                    <span class="absolute -top-3.5 right-6 bg-brandGreen text-white text-xs uppercase tracking-widest font-bold px-3 py-1 rounded-full">Most Popular</span>
-                    <div>
-                        <h4 class="text-xl font-bold text-slate-900">Advanced Master Wellness</h4>
-                        <p class="text-xs text-brandGreen font-bold mt-1">Includes 85 Vital Parameters</p>
-                        <p class="text-slate-600 text-sm mt-4">Covers Executive Profile metrics plus complete Thyroid Profile, Vitamin D, and Vitamin B12 evaluations.</p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t"><a href="https://wa.me/918087870121" class="block text-center bg-brandGreen hover:bg-brandGreenDark text-white font-bold py-2.5 rounded-xl transition">Book via WhatsApp</a></div>
-                </div>
-                <!-- Package Card 3 -->
-                <div class="bg-white border border-slate-200 rounded-3xl p-8 hover:border-brandBlue transition relative flex flex-col justify-between shadow-sm">
-                    <div>
-                        <h4 class="text-xl font-bold text-brandBlue">Diabetes & Cardiac Care</h4>
-                        <p class="text-xs text-slate-400 mt-1">Includes 40 Vital Parameters</p>
-                        <p class="text-slate-600 text-sm mt-4">Specialized tracing for blood glucose curves, HbA1c, extended Lipid Profile metrics, and Kidney tracking.</p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t"><a href="https://wa.me/918087870121" class="block text-center border-2 border-brandBlue text-brandBlue font-bold py-2.5 rounded-xl hover:bg-brandBlue hover:text-white transition">Book via WhatsApp</a></div>
-                </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl">
+                <h3 class="font-bold text-brandBlue">Diabetes Tests</h3>
+                <p>FBS, PPBS, RBS, HbA1c, Glucose Tolerance Test</p>
             </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl">
+                <h3 class="font-bold text-brandBlue">Thyroid Tests</h3>
+                <p>T3, T4, TSH, Free T3, Free T4</p>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl">
+                <h3 class="font-bold text-brandBlue">Liver Function Tests</h3>
+                <p>SGOT, SGPT, Bilirubin, ALP, Albumin</p>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl">
+                <h3 class="font-bold text-brandBlue">Kidney Function Tests</h3>
+                <p>Urea, Creatinine, Uric Acid, Sodium, Potassium</p>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-xl">
+                <h3 class="font-bold text-brandBlue">Vitamin Tests</h3>
+                <p>Vitamin D, Vitamin B12, Iron Profile, Calcium</p>
+            </div>
+
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- 6. GOOGLE REVIEWS & RATING INTEGRATION -->
-    <section id="reviews" class="py-20 bg-slate-100 border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-            <span class="text-brandBlue font-bold tracking-wider uppercase">Patient Testimonials</span>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950 mb-12">Verified Google Rating & Feedback</h2>
-            <div class="max-w-md mx-auto bg-white p-8 rounded-3xl shadow-xl border border-slate-200 text-center">
-                <div class="flex items-center justify-center space-x-2 text-yellow-400 text-4xl mb-3">
-                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                </div>
-                <h3 class="text-4xl font-black text-slate-900">4.9 / 5.0</h3>
-                <p class="text-sm font-semibold text-slate-500 mt-1">Based on patient submissions on Google My Business</p>
-                <p class="text-xs text-slate-400 mt-4 italic leading-relaxed">
-                    "Very clean premises, skilled staff for blood collection, and highly accurate medical reports delivered directly onto my WhatsApp link on time."
-                </p>
-                <a href="https://g.page/r/YOUR_GOOGLE_REVIEW_ID/review" target="_blank" class="mt-6 inline-flex items-center space-x-2 bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-3 rounded-xl transition text-sm">
-                    <i class="fa-brands fa-google text-lg"></i>
-                    <span>Review Us on Google Maps</span>
-                </a>
-            </div>
-        </div>
-    </section>
+<!-- FOOTER -->
+<footer class="bg-black text-white text-center p-6">
 
-    <!-- 7. MAP LOCATION EMBED -->
-    <section id="contact" class="py-20 bg-white border-b border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                <div class="lg:col-span-5 space-y-6">
-                    <h2 class="text-3xl font-extrabold text-slate-950">Find Our Laboratory</h2>
-                    <p class="text-slate-600">
-                
+    <p>© 2026 Kadam Diagnostic & Pathology Laboratory. All Rights Reserved.</p>
+
+    <div class="mt-3 space-x-4">
+        <a href="tel:8087870121" class="text-green-400">Call</a>
+        <a href="https://wa.me/918087870121" class="text-green-400">WhatsApp</a>
+    </div>
+
+</footer>
+
+</body>
+</html>
